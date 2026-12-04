@@ -1,4 +1,4 @@
-<img width="522" height="302" alt="image" src="https://github.com/user-attachments/assets/7512ff33-c63c-41e8-8c9e-53feea088890" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
+EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | **Name:Megala M S** | | **Reg. No.:212225040230** | |
 |---|---|---|---|
